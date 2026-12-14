@@ -4,8 +4,6 @@
   <img src="https://komarev.com/ghpvc/?username=Surya-1210&color=313131&style=flat" alt="Profile views" />
 </p>
 
-## Quick Info
-
 | Field     | Details                                                |
 | --------- | ------------------------------------------------------ |
 | Name      | Surya                                                  |
