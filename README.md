@@ -16,7 +16,10 @@ I'm an Information Technology student passionate about building software and exp
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Surya-1210&theme=github_dark" alt="Profile details" width="49%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Surya-1210&theme=github_dark" alt="Profile details" width="98%" />
+</p>
+
+<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Surya-1210&theme=github_dark&utcOffset=5" alt="Commits" width="49%" />
 </p>
 
@@ -33,4 +36,4 @@ I'm an Information Technology student passionate about building software and exp
 
 ## Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-313131?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-313131?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/surya-p1210)
