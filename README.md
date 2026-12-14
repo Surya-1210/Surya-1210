@@ -1,9 +1,3 @@
-<h1 align="center">Surya</h1>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Surya-1210&color=313131&style=flat" alt="Profile views" />
-</p>
-
 ## About Me
 
 Hello World, I am **Surya** 👋
