@@ -4,6 +4,12 @@
   <img src="https://komarev.com/ghpvc/?username=Surya-1210&color=313131&style=flat" alt="Profile views" />
 </p>
 
+## About Me
+
+Hello World, I am **Surya** 👋
+
+I'm an Information Technology student passionate about building software and exploring new technologies.
+
 | Field     | Details                                                |
 | --------- | ------------------------------------------------------ |
 | Name      | Surya                                                  |
@@ -12,12 +18,6 @@
 | Location  | Chennai, Tamil Nadu, India                             |
 | Skills    | Java, Python, C++, JavaScript, Node.js, Express, MySQL |
 | Focus     | Full Stack Development, Problem Solving                |
-
-## About Me
-
-Hello World, I am **Surya** 👋
-
-I'm an Information Technology student passionate about building software and exploring new technologies.
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Surya-1210&theme=github_dark" alt="GitHub stats" width="49%" />
